@@ -1,20 +1,43 @@
 {
   "name": "heezus-lossless",
   "displayName": "HEEZUS Lossless",
-  "version": "0.2.0",
-  "description": "HEEZUS multi-provider music discovery extension (YouTube Music & Apple Music metadata).",
+  "version": "0.3.0",
+  "description": "HEEZUS multi-provider music discovery (YouTube Music & Apple Music) and open-access Internet Archive downloader.",
   "homepage": "https://github.com/harshydv1614115/heezus-lossless",
   "type": [
-    "metadata_provider"
+    "metadata_provider",
+    "download_provider"
   ],
   "permissions": {
     "network": [
       "music.youtube.com",
-      "itunes.apple.com"
+      "itunes.apple.com",
+      "archive.org",
+      "*.archive.org"
     ],
     "storage": false,
-    "file": false
+    "file": true
   },
+  "qualityOptions": [
+    {
+      "id": "lossless",
+      "kind": "lossless",
+      "label": "Lossless (FLAC / WAV)",
+      "description": "Downloads lossless FLAC or WAV when provided by Internet Archive."
+    },
+    {
+      "id": "high",
+      "kind": "lossy",
+      "label": "High (MP3 / M4A / OGG)",
+      "description": "Downloads compressed MP3, M4A, or OGG audio."
+    },
+    {
+      "id": "best",
+      "kind": "lossless",
+      "label": "Best Available",
+      "description": "Prefers lossless FLAC/WAV, falling back to MP3/M4A/OGG."
+    }
+  ],
   "searchBehavior": {
     "enabled": true,
     "placeholder": "Search songs, artists, albums, playlists...",

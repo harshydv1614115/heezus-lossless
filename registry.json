@@ -7,16 +7,17 @@
       "id": "heezus-lossless",
       "name": "heezus-lossless",
       "display_name": "HEEZUS Lossless",
-      "version": "0.1.1",
-      "description": "HEEZUS music discovery provider backed by Internet Archive metadata.",
-      "download_url": "https://github.com/harshydv1614115/heezus-lossless/releases/download/v0.1.1/heezus-lossless.sflx",
+      "version": "0.2.0",
+      "description": "HEEZUS multi-provider music discovery extension (YouTube Music & Apple Music metadata).",
+      "download_url": "https://github.com/harshydv1614115/heezus-lossless/releases/download/v0.2.0/heezus-lossless.sflx",
       "category": "metadata",
       "tags": [
         "metadata",
-        "internet-archive"
+        "youtube-music",
+        "apple-music"
       ],
       "updated_at": "2026-12-29",
-      "sha256": "66336eb3cc50c9202ccb8d143074118477e111288143bdcc89661848c9aea7a1"
+      "sha256": "47ea1b94fae2514e23eed91805368caefef2cd35b44ebc59bc5e2e207a1cfc2b"
     }
   ]
 }

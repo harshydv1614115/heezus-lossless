@@ -1,22 +1,29 @@
 {
   "name": "heezus-lossless",
   "displayName": "HEEZUS Lossless",
-  "version": "0.1.1",
-  "description": "HEEZUS music discovery provider backed by Internet Archive metadata.",
+  "version": "0.2.0",
+  "description": "HEEZUS multi-provider music discovery extension (YouTube Music & Apple Music metadata).",
   "homepage": "https://github.com/harshydv1614115/heezus-lossless",
   "type": [
     "metadata_provider"
   ],
   "permissions": {
     "network": [
-      "archive.org"
+      "music.youtube.com",
+      "itunes.apple.com"
     ],
     "storage": false,
     "file": false
   },
   "searchBehavior": {
     "enabled": true,
-    "placeholder": "Search Internet Archive audio..."
+    "placeholder": "Search songs, artists, albums, playlists...",
+    "filters": [
+      { "id": "track", "label": "Songs" },
+      { "id": "artist", "label": "Artists" },
+      { "id": "album", "label": "Albums" },
+      { "id": "playlist", "label": "Playlists" }
+    ]
   },
   "skipMetadataEnrichment": false,
   "skipBuiltInFallback": false

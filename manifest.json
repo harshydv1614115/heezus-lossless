@@ -2,18 +2,22 @@
   "name": "heezus-lossless",
   "displayName": "HEEZUS Lossless",
   "version": "0.1.0",
-  "description": "HEEZUS music discovery and verified audio quality provider.",
-  "author": "HEEZUS",
+  "description": "HEEZUS music discovery provider backed by Internet Archive metadata.",
+  "homepage": "https://github.com/harshydv1614115/heezus-lossless",
+  "type": [
+    "metadata_provider"
+  ],
   "permissions": {
     "network": [
       "archive.org"
     ],
-    "storage": true,
-    "file": true
+    "storage": false,
+    "file": false
   },
-  "type": [
-    "metadata_provider"
-  ],
+  "searchBehavior": {
+    "enabled": true,
+    "placeholder": "Search Internet Archive audio..."
+  },
   "skipMetadataEnrichment": false,
   "skipBuiltInFallback": false
 }

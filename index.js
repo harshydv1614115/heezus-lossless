@@ -128,6 +128,32 @@ function getProvider(id) {
   }) || null;
 }
 
+function escapeLuceneTerm(term) {
+  return String(term || "").replace(/([+\-&|!(){}[\]^"~*?:\\/])/g, "\\$1");
+}
+
+function buildArchiveSearchExpression(cleanQuery) {
+  var tokens = cleanQuery
+    .split(/\s+/)
+    .map(escapeLuceneTerm)
+    .filter(Boolean);
+
+  if (!tokens.length) {
+    return "";
+  }
+
+  var fieldClauses = tokens
+    .map(function (token) {
+      return "(title:" + token + " OR creator:" + token + ")";
+    })
+    .join(" AND ");
+
+  return (
+    "mediatype:audio AND (" + fieldClauses + ") " +
+    "AND -collection:(podcasts OR podcasts_mirror OR podcasts_miscellaneous OR librivoxaudio OR audio_bookspoetry OR oldtimeradio)"
+  );
+}
+
 var InternetArchiveProvider = {
   id: "internet-archive",
   name: "Internet Archive",
@@ -142,10 +168,16 @@ var InternetArchiveProvider = {
     if (rows < 1) rows = 1;
     if (rows > 50) rows = 50;
 
+    var expr = buildArchiveSearchExpression(cleanQuery);
+    if (!expr) {
+      return [];
+    }
+
     var url =
       "https://archive.org/advancedsearch.php?q=" +
-      encodeURIComponent("mediatype:audio AND (" + cleanQuery + ")") +
+      encodeURIComponent(expr) +
       "&fl[]=identifier&fl[]=title&fl[]=creator&fl[]=year" +
+      "&sort[]=downloads+desc" +
       "&rows=" + rows +
       "&output=json";
 

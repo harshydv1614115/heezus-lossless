@@ -1,7 +1,7 @@
 {
   "name": "heezus-lossless",
   "displayName": "HEEZUS Lossless",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "HEEZUS music discovery provider backed by Internet Archive metadata.",
   "homepage": "https://github.com/harshydv1614115/heezus-lossless",
   "type": [

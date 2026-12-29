@@ -7,16 +7,16 @@
       "id": "heezus-lossless",
       "name": "heezus-lossless",
       "display_name": "HEEZUS Lossless",
-      "version": "0.1.0",
+      "version": "0.1.1",
       "description": "HEEZUS music discovery provider backed by Internet Archive metadata.",
-      "download_url": "https://github.com/harshydv1614115/heezus-lossless/releases/download/v0.1.0/heezus-lossless.sflx",
+      "download_url": "https://github.com/harshydv1614115/heezus-lossless/releases/download/v0.1.1/heezus-lossless.sflx",
       "category": "metadata",
       "tags": [
         "metadata",
         "internet-archive"
       ],
       "updated_at": "2026-12-29",
-      "sha256": "c69646074a974f5061878c631b615f856d609cdfdabc8ad296914e0c029c6b81"
+      "sha256": "66336eb3cc50c9202ccb8d143074118477e111288143bdcc89661848c9aea7a1"
     }
   ]
 }

@@ -1,0 +1,19 @@
+{
+  "name": "heezus-lossless",
+  "displayName": "HEEZUS Lossless",
+  "version": "0.1.0",
+  "description": "HEEZUS music discovery and verified audio quality provider.",
+  "author": "HEEZUS",
+  "permissions": {
+    "network": [
+      "archive.org"
+    ],
+    "storage": true,
+    "file": true
+  },
+  "type": [
+    "metadata_provider"
+  ],
+  "skipMetadataEnrichment": false,
+  "skipBuiltInFallback": false
+}
